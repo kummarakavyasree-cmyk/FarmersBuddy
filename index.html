@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f5ef">
+  <title>FarmersBuddy | Good morning, Anika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="FarmersBuddy home">
+        <span class="brand-mark">F</span>
+        <span>farmers<span>buddy</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-item active" href="#overview"><span class="nav-icon">◒</span>Overview</a>
+        <a class="nav-item" href="#crops"><span class="nav-icon">⌁</span>My crops</a>
+        <a class="nav-item" href="#market"><span class="nav-icon">↗</span>Market prices</a>
+        <a class="nav-item" href="#field-log"><span class="nav-icon">＋</span>Field log</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="tip-card">
+          <span class="tip-sun">☀</span>
+          <p><strong>Field tip</strong><br>Mulch around young plants before the weekend heat.</p>
+        </div>
+        <a class="nav-item" href="#settings"><span class="nav-icon">⚙</span>Settings</a>
+        <div class="profile"><span class="avatar">AR</span><span><strong>Anika Rao</strong><small>Green Valley Farm</small></span><span class="more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="content" id="top">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">F</span><span>farmers<span>buddy</span></span></div>
+        <div class="breadcrumbs">Tuesday, 28 May 2024 <span>/</span> Green Valley Farm</div>
+        <div class="top-actions"><button class="icon-button" aria-label="Notifications">♧<i></i></button><button class="avatar small">AR</button></div>
+      </header>
+
+      <section class="welcome" id="overview">
+        <div><p class="eyebrow">YOUR FARM, AT A GLANCE</p><h1>Good morning, Anika<span>.</span></h1><p class="lede">A clear day for good work. Here’s what needs your attention.</p></div>
+        <button class="primary-button" id="openLog"><span>＋</span> Log field activity</button>
+      </section>
+
+      <section class="stats-grid" aria-label="Farm summary">
+        <article class="stat-card accent-green"><div class="stat-label"><span class="stat-dot"></span>Farm health</div><div class="stat-main"><strong>Good</strong><span class="trend up">↑ 4.8%</span></div><p>Compared with last month</p></article>
+        <article class="stat-card accent-yellow"><div class="stat-label"><span class="stat-dot"></span>Today’s weather</div><div class="stat-main"><strong>28°<small>C</small></strong><span class="weather-icon">☀</span></div><p>Sunny · feels like 30°C</p></article>
+        <article class="stat-card accent-orange"><div class="stat-label"><span class="stat-dot"></span>Rainfall this month</div><div class="stat-main"><strong>42<small>mm</small></strong><span class="trend neutral">of 65 mm</span></div><div class="progress"><span style="width:65%"></span></div></article>
+        <article class="stat-card accent-blue"><div class="stat-label"><span class="stat-dot"></span>Next task</div><div class="stat-main"><strong>Watering</strong><span class="due">Today</span></div><p>Tomatoes · North plot</p></article>
+      </section>
+
+      <div class="section-heading" id="crops"><div><p class="eyebrow">KEEP AN EYE ON THEM</p><h2>Your crops</h2></div><a href="#crops">View all crops <span>→</span></a></div>
+      <section class="crop-grid">
+        <article class="crop-card crop-tomato" id="tomatoCard"><div class="crop-top"><span class="crop-emoji">🍅</span><span class="health-pill healthy">Healthy</span></div><h3>Tomatoes</h3><p>North plot · 2.4 acres</p><div class="crop-footer"><span>Harvest in <strong>18 days</strong></span><span class="sparkline green-line">╱╲╱╱╲╱</span></div></article>
+        <article class="crop-card crop-wheat" id="wheatCard"><div class="crop-top"><span class="crop-emoji">🌾</span><span class="health-pill watch">Watch</span></div><h3>Wheat</h3><p>East field · 5.1 acres</p><div class="crop-footer"><span>Harvest in <strong>32 days</strong></span><span class="sparkline gold-line">╱╱╲╱╲╱</span></div></article>
+        <article class="crop-card crop-chilli" id="chilliCard"><div class="crop-top"><span class="crop-emoji">🌶</span><span class="health-pill healthy">Healthy</span></div><h3>Chillies</h3><p>South plot · 1.2 acres</p><div class="crop-footer"><span>Harvest in <strong>9 days</strong></span><span class="sparkline red-line">╱╲╱╲╱╱</span></div></article>
+      </section>
+
+      <div class="lower-grid">
+        <section class="panel market-panel" id="market"><div class="panel-heading"><div><p class="eyebrow">LOCAL MANDI · UPDATED 2H AGO</p><h2>Market snapshot</h2></div><a href="#market" class="text-link">See all prices →</a></div><div class="market-list"><div class="market-row"><span class="commodity tomato-dot"></span><strong>Tomato</strong><span class="market-price">₹ 2,840 <small>/ quintal</small></span><span class="market-up">↑ 6.2%</span></div><div class="market-row"><span class="commodity wheat-dot"></span><strong>Wheat</strong><span class="market-price">₹ 2,275 <small>/ quintal</small></span><span class="market-up">↑ 1.8%</span></div><div class="market-row"><span class="commodity chilli-dot"></span><strong>Green chilli</strong><span class="market-price">₹ 5,100 <small>/ quintal</small></span><span class="market-down">↓ 2.1%</span></div></div></section>
+        <section class="panel tasks-panel"><div class="panel-heading"><div><p class="eyebrow">YOUR DAY</p><h2>Upcoming tasks</h2></div><span class="task-count">3 open</span></div><div class="task-list"><label class="task"><input type="checkbox"><span class="check"></span><span><strong>Water tomato beds</strong><small>Today · North plot</small></span><b class="priority high">High</b></label><label class="task"><input type="checkbox"><span class="check"></span><span><strong>Check wheat leaves</strong><small>Tomorrow · East field</small></span><b class="priority normal">Normal</b></label><label class="task"><input type="checkbox"><span class="check"></span><span><strong>Order drip filters</strong><small>30 May · Supplies</small></span><b class="priority normal">Normal</b></label></div></section>
+      </div>
+     <section class="activity-section">
+    <h2>Recent Field Activity</h2>
+    <div id="activityList"></div>
+</section> 
+    </main>
+  </div>
+  <dialog id="logDialog"><form method="dialog" id="logForm"><button class="close-button" value="cancel" aria-label="Close">×</button><p class="eyebrow">FIELD LOG</p><h2>What happened today?</h2><label>Activity<select><option>Watering</option><option>Fertilizing</option><option>Pest check</option><option>Harvest</option></select></label><label>Crop<select><option>Tomatoes · North plot</option><option>Wheat · East field</option><option>Chillies · South plot</option></select></label><label>Notes<textarea placeholder="Add a note (optional)"></textarea></label><button class="primary-button" value="save">Save activity</button></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
